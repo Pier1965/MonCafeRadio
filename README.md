@@ -1,6 +1,6 @@
 # MonCafeRadio
 
-🇬🇧 [English](README.md) | 🇮🇹 **Italiano** | 🇷🇺 [Русский](README.ru.md)
+🇬🇧 [English](README.en.md) | 🇮🇹 **Italiano** | 🇷🇺 [Русский](README.ru.md)
 
 **Web Radio basata su ESP32** con decoder hardware MP3 VS1053, doppia modalità Orologio/Radio, telecomando IR, pulsanti fisici, interfaccia web di gestione e aggiornamenti firmware Over-The-Air (OTA).
 
