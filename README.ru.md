@@ -7,7 +7,7 @@
 | | |
 | :---: | :---: |
 | ![MonCafeRadio](Docs/Pictures/Radio.jpg) | ![Фото 1](Docs/Pictures/photo_2026-12-31_12-12-11.jpg) |
-| ![Фото 2](Docs/Pictures/photo_2026-12-31_12-12-16.jpg) | ![Фото 3](Docs/Pictures/photo_2026-12-31_12-12-20.jpg) |
+| ![Фото 2](Docs/Pictures/photo_2026-12-31_12-12-16.jpg) | ![Фото 3](Docs/Pictures/Basetta_rame.jpg) |
 
 ## Основные возможности
 - **Аппаратное декодирование аудиопотоков** на базе VS1053 (`ESP32_VS1053_Stream`).

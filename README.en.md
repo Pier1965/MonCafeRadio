@@ -7,7 +7,7 @@ An **ESP32-based Internet Web Radio** with VS1053 MP3 hardware decoder, Clock/Ra
 | | |
 | :---: | :---: |
 | ![MonCafeRadio](Docs/Pictures/Radio.jpg) | ![Photo 1](Docs/Pictures/photo_2026-12-31_12-12-11.jpg) |
-| ![Photo 2](Docs/Pictures/photo_2026-12-31_12-12-16.jpg) | ![Photo 3](Docs/Pictures/photo_2026-12-31_12-12-20.jpg) |
+| ![Photo 2](Docs/Pictures/photo_2026-12-31_12-12-16.jpg) | ![Photo 3](Docs/Pictures/Basetta_rame.jpg) |
 
 ## Features
 - **Hardware MP3/AAC/OGG streaming** via VS1053 decoder (`ESP32_VS1053_Stream`).

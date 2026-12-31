@@ -7,7 +7,7 @@
 | | |
 | :---: | :---: |
 | ![MonCafeRadio](Docs/Pictures/Radio.jpg) | ![Foto 1](Docs/Pictures/photo_2026-12-31_12-12-11.jpg) |
-| ![Foto 2](Docs/Pictures/photo_2026-12-31_12-12-16.jpg) | ![Foto 3](Docs/Pictures/photo_2026-12-31_12-12-20.jpg) |
+| ![Foto 2](Docs/Pictures/photo_2026-12-31_12-12-16.jpg) | ![Foto 3](Docs/Pictures/Basetta_rame.jpg) |
 
 ## Caratteristiche
 - **Streaming audio hardware** tramite modulo VS1053 (`ESP32_VS1053_Stream`).
