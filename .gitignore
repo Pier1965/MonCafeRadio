@@ -1,0 +1,30 @@
+# PlatformIO build artifacts and cache
+.pio/
+.vscode/
+.clangd/
+compile_commands.json
+
+# Editor backup and temporary files
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+
+# FreeCAD backup files
+*.FCBak
+*.FCStd1
+
+# CAM / CNC temporary and log files
+*.log
+*.cut
+router.tmp
+
+# Compressed library archives already unpacked in lib/
+lib/*.zip
+sinc.sh
+
+
+
